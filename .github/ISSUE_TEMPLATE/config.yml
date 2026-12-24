@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/problem-solving-software/downloads/security/advisories/new
+    about: Report a vulnerability privately here or by e-mail to contact@marvin.mt. Never in a public issue.

@@ -1,0 +1,53 @@
+name: Report a problem
+description: Something in VibeAdmin does not work as expected.
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Leave out host names, addresses, user names, passwords, keys and
+        tokens, and replace real names with examples such as `server-1` and `192.0.2.10`.
+        For a security problem, do not use this form: write to contact@marvin.mt.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - VibeAdmin
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the app's About window.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+      placeholder: macOS 27.2, MacBook Air (M3)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps that lead to the problem, one per line.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: This report and its screenshots contain no real host name, address, user name, password, key or token.
+          required: true
